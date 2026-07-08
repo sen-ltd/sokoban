@@ -81,3 +81,11 @@ src/main.ts         — DOM shell: grid, input, undo, animated solve, dead overl
 ## License
 
 MIT
+
+<!-- sen-publish:links -->
+## Links
+
+- 🌐 Demo: https://sen.ltd/portfolio/sokoban/
+- 📝 記事: https://qiita.com/sen-ltd/items/b48bdf0a0079e77c8c8f
+- 📝 dev.to: https://dev.to/sendotltd/solving-sokoban-backward-provable-dead-squares-via-pull-bfs-and-a-push-optimal-bfs-solver-3bi1
+<!-- /sen-publish:links -->
